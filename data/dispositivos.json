@@ -1,0 +1,24 @@
+
+[
+    {
+        "id": 1,
+        "nombre": "R1",
+        "tipo": "Router",
+        "ip": "10.1.1.1",
+        "estado": "Activo"
+    },
+    {
+        "id": 2,
+        "nombre": "R2",
+        "tipo": "Router",
+        "ip": "10.1.1.2",
+        "estado": "Activo"
+    },
+    {
+        "id": 3,
+        "nombre": "S1",
+        "tipo": "Switch",
+        "ip": "10.1.1.3",
+        "estado": "Activo"
+    }
+]
